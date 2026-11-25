@@ -19,3 +19,6 @@ Data: `src/data/councils.ts` (descriptions + schism timeline). Acceptance: `prof
 
 ## Schisms timeline (in `councils.ts › schisms`)
 431 Church of the East · 451 Chalcedonian split · 1054 Great Schism · 1517 Reformation · 1525 Anabaptists · 1534 Church of England · 1536–60 Reformed · 1609 Baptists · 1652 Quakers · 1738–84 Methodism · 1830 Stone–Campbell & LDS · 1863 Adventists · 1879 Bible Students → JW (1931) · 1906 Azusa / 1916 Oneness · 20th c. non-denominational.
+
+## Full texts (councils 1-7)
+`src/data/councilTexts.ts` (EN) + `src/data/pl/councilTexts.ts` (PL), rendered by `src/components/CouncilTexts.astro` as "The council's own words" (one collapsible block per document, first open). Verbatim doctrinal texts only: creeds, definitions of faith, anathemas, Ephesus's sentence and canon 7; no disciplinary canons or narrative acts. English = Percival, NPNF2 vol. 14 (1900), public domain; Polish = the site's own translation. Sources, inclusion choices and edits: [raw/council-texts.md](../../raw/council-texts.md). Councils 8-21 have no texts yet.

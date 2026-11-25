@@ -1,0 +1,43 @@
+---
+import type { CouncilTextDoc } from '../data/councilTexts';
+import { useT, type Lang } from '../i18n';
+interface Props { docs: CouncilTextDoc[]; lang: Lang; sourceUrl?: string }
+const { docs, lang, sourceUrl } = Astro.props;
+const t = useT(lang);
+/** Short unnumbered lines inside a decree are headings ("The Creed of the 318 Fathers…") or salutations. */
+const isHeading = (p: string) => p.length < 130 && !/^\d+\./.test(p) && !/^(We believe|Wierzymy)/.test(p);
+const numbered = (p: string) => p.match(/^(\d+)\.\s+([\s\S]*)$/);
+---
+<section id="texts" class="card mt-6 scroll-mt-6 p-6 sm:p-10">
+  <p class="eyebrow">{t('Primary sources')}</p>
+  <h2 class="mt-2 font-display text-2xl font-semibold sm:text-3xl">{t('The council’s own words')}</h2>
+  <p class="mt-2 max-w-[70ch] text-muted">{t('Its creeds and definitions of faith, in full and word for word.')}</p>
+
+  {docs.map((d, i) => (
+    <details class="group mt-6 border-t border-line pt-5" open={i === 0}>
+      <summary class="flex cursor-pointer list-none items-start justify-between gap-4 rounded-lg focus-visible:outline-2 focus-visible:outline-gold [&::-webkit-details-marker]:hidden">
+        <span class="min-w-0">
+          <span class="block font-display text-xl font-semibold sm:text-2xl">{d.title}</span>
+          <span class="mt-1 block max-w-[70ch] text-sm text-muted">{d.intro}</span>
+        </span>
+        <svg viewBox="0 0 20 20" class="mt-1.5 size-5 flex-none text-muted transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5" /></svg>
+      </summary>
+      <div class="council-text mt-5 max-w-[72ch] border-l-2 border-gold/50 pl-5 font-display text-[1.05rem] leading-[1.75] break-words hyphens-auto sm:pl-7 sm:text-[1.15rem]">
+        {d.paras.map((p) => {
+          const m = numbered(p);
+          if (m) return <p><span class="mr-1.5 font-semibold text-gold">{m[1]}.</span>{m[2]}</p>;
+          return isHeading(p) ? <p class="text-base text-muted italic">{p}</p> : <p>{p}</p>;
+        })}
+      </div>
+    </details>
+  ))}
+
+  <p class="mt-8 border-t border-line pt-4 text-xs leading-relaxed text-muted">
+    {t('English translation: H. R. Percival, in Schaff & Wace, Nicene and Post-Nicene Fathers, 2nd series, vol. 14 (1900). Public domain. Square brackets are the translator’s.')}
+    {sourceUrl && <> <a href={sourceUrl} class="underline underline-offset-2 hover:text-ink" rel="noopener" target="_blank">{t('Read the source')} ↗</a></>}
+  </p>
+</section>
+
+<style>
+  .council-text p + p { margin-top: 1rem; }
+</style>

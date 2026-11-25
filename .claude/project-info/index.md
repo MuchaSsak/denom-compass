@@ -25,6 +25,7 @@ Catalog of every page in this wiki. Schema and routing: `/CLAUDE.md`.
 - [research-matrix.md](raw/research-matrix.md) - full sourced research dump (matrix JSON, per-cell notes + URLs, facts, councils) - 2026-11-17
 - [mobbin-refs.md](raw/mobbin-refs.md) - Mobbin screens used as UI references - 2026-11-17
 - [council-details.md](raw/council-details.md) - sourced facts for each council detail page - 2026-11-17
+- [council-texts.md](raw/council-texts.md) - sources and editorial notes for the full council texts (councils 1-7) - 2026-11-25
 - [ethics-stances.md](raw/ethics-stances.md) - sources for the marriage and abortion stances - 2026-11-17
 - [neutrality-review.md](raw/neutrality-review.md) - neutrality/naming review of all content - 2026-11-17
 

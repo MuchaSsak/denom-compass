@@ -3,8 +3,11 @@ import Base from '../../../layouts/Base.astro';
 import Badge from '../../../components/Badge.astro';
 import Annotated from '../../../components/Annotated.astro';
 import AnnotTip from '../../../components/AnnotTip.astro';
+import CouncilTexts from '../../../components/CouncilTexts.astro';
 import { councils as baseCouncils, councilSlug } from '../../../data/councils';
 import { councilMatters } from '../../../data/councilMatters';
+import { councilTexts as enCouncilTexts, councilTextSources } from '../../../data/councilTexts';
+import plCouncilTexts from '../../../data/pl/councilTexts';
 import { dataFor } from '../../../data/localized';
 import { makeGlosser } from '../../../lib/gloss';
 import { LANGS, useT, href, type Lang } from '../../../i18n';
@@ -19,6 +22,7 @@ const { councils, councilDetails, creeds, topicTitles, denominations } = dataFor
 const c = councils[n - 1];
 const x = councilDetails[n];
 const matters = councilMatters[n]?.[lang];
+const texts = (lang === 'pl' ? plCouncilTexts : enCouncilTexts)[n] ?? [];
 const g = makeGlosser(lang, x?.term ? [x.term.word] : []);
 
 const received = denominations.filter((d) => d.councils.includes(n));
@@ -140,14 +144,17 @@ const fullName = lang === 'pl' ? `Sobór ${c.name.charAt(0).toLowerCase()}${c.na
         )}
       </section>
 
-      {(relCreeds.length > 0 || (x?.topics ?? []).length > 0) && (
+      {(texts.length > 0 || relCreeds.length > 0 || (x?.topics ?? []).length > 0) && (
         <section class="flex flex-wrap gap-1.5">
+          {texts.length > 0 && <a href="#texts" class="chip hover:text-ink">{t('Full text of its decrees')} ↓</a>}
           {relCreeds.map((k) => <a href={href(lang, `/creeds/${k.id}`)} class="chip hover:text-ink">{k.name} →</a>)}
           {(x?.topics ?? []).map((tp) => <a href={href(lang, `/doctrines#${tp}`)} class="chip hover:text-ink">{topicTitles[tp] ?? tp} →</a>)}
         </section>
       )}
     </aside>
   </div>
+
+  {texts.length > 0 && <CouncilTexts docs={texts} lang={lang} sourceUrl={councilTextSources[n]} />}
 
   <nav class="mt-8 grid gap-3 sm:grid-cols-2">
     {prev ? (

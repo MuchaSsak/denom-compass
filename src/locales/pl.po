@@ -271,6 +271,11 @@ msgid "Ecumenical councils"
 msgstr "Sobory powszechne"
 
 #. js-lingui-explicit-id
+#: src/components/CouncilTexts.astro
+msgid "English translation: H. R. Percival, in Schaff & Wace, Nicene and Post-Nicene Fathers, 2nd series, vol. 14 (1900). Public domain. Square brackets are the translator’s."
+msgstr "Przekład polski przygotowany dla serwisu na podstawie angielskiego przekładu H. R. Percivala (Schaff i Wace, Nicene and Post-Nicene Fathers, seria 2, t. 14, 1900), z uwzględnieniem oryginału greckiego. Nawiasy kwadratowe pochodzą od tłumacza."
+
+#. js-lingui-explicit-id
 #: src/components/Results.svelte
 msgid "Every tradition"
 msgstr "Wszystkie tradycje"
@@ -294,6 +299,11 @@ msgstr "Stanowczo"
 #: src/components/CompassChart.svelte
 msgid "Free will"
 msgstr "Wolna wola"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/councils/[slug].astro
+msgid "Full text of its decrees"
+msgstr "Pełny tekst jego orzeczeń"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/creeds/[id].astro
@@ -354,6 +364,11 @@ msgstr "Własnymi słowami…"
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Is this your tradition?"
 msgstr "Czy to twoja tradycja?"
+
+#. js-lingui-explicit-id
+#: src/components/CouncilTexts.astro
+msgid "Its creeds and definitions of faith, in full and word for word."
+msgstr "Jego wyznania i definicje wiary, w całości i słowo w słowo."
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
@@ -542,6 +557,11 @@ msgid "Previous question"
 msgstr "Poprzednie pytanie"
 
 #. js-lingui-explicit-id
+#: src/components/CouncilTexts.astro
+msgid "Primary sources"
+msgstr "Źródła"
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Privacy"
 msgstr "Prywatność"
@@ -588,6 +608,11 @@ msgstr "Czytaj"
 #: src/components/Results.svelte
 msgid "Read more"
 msgstr "Czytaj więcej"
+
+#. js-lingui-explicit-id
+#: src/components/CouncilTexts.astro
+msgid "Read the source"
+msgstr "Tekst angielski"
 
 #. js-lingui-explicit-id
 #: src/components/AiReading.svelte
@@ -749,6 +774,11 @@ msgstr "Usługa AI jest teraz niedostępna. Spróbuj później."
 #: src/components/Results.svelte
 msgid "The compass"
 msgstr "Kompas"
+
+#. js-lingui-explicit-id
+#: src/components/CouncilTexts.astro
+msgid "The council’s own words"
+msgstr "Słowami soboru"
 
 #. js-lingui-explicit-id
 #: src/components/AiReading.svelte

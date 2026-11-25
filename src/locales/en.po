@@ -271,6 +271,11 @@ msgid "Ecumenical councils"
 msgstr "Ecumenical councils"
 
 #. js-lingui-explicit-id
+#: src/components/CouncilTexts.astro
+msgid "English translation: H. R. Percival, in Schaff & Wace, Nicene and Post-Nicene Fathers, 2nd series, vol. 14 (1900). Public domain. Square brackets are the translator’s."
+msgstr "English translation: H. R. Percival, in Schaff & Wace, Nicene and Post-Nicene Fathers, 2nd series, vol. 14 (1900). Public domain. Square brackets are the translator’s."
+
+#. js-lingui-explicit-id
 #: src/components/Results.svelte
 msgid "Every tradition"
 msgstr "Every tradition"
@@ -294,6 +299,11 @@ msgstr "Firm"
 #: src/components/CompassChart.svelte
 msgid "Free will"
 msgstr "Free will"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/councils/[slug].astro
+msgid "Full text of its decrees"
+msgstr "Full text of its decrees"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/creeds/[id].astro
@@ -354,6 +364,11 @@ msgstr "In your own words…"
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Is this your tradition?"
 msgstr "Is this your tradition?"
+
+#. js-lingui-explicit-id
+#: src/components/CouncilTexts.astro
+msgid "Its creeds and definitions of faith, in full and word for word."
+msgstr "Its creeds and definitions of faith, in full and word for word."
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
@@ -542,6 +557,11 @@ msgid "Previous question"
 msgstr "Previous question"
 
 #. js-lingui-explicit-id
+#: src/components/CouncilTexts.astro
+msgid "Primary sources"
+msgstr "Primary sources"
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Privacy"
 msgstr "Privacy"
@@ -588,6 +608,11 @@ msgstr "Read"
 #: src/components/Results.svelte
 msgid "Read more"
 msgstr "Read more"
+
+#. js-lingui-explicit-id
+#: src/components/CouncilTexts.astro
+msgid "Read the source"
+msgstr "Read the source"
 
 #. js-lingui-explicit-id
 #: src/components/AiReading.svelte
@@ -749,6 +774,11 @@ msgstr "The AI service is unavailable right now. Try again later."
 #: src/components/Results.svelte
 msgid "The compass"
 msgstr "The compass"
+
+#. js-lingui-explicit-id
+#: src/components/CouncilTexts.astro
+msgid "The council’s own words"
+msgstr "The council’s own words"
 
 #. js-lingui-explicit-id
 #: src/components/AiReading.svelte
