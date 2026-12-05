@@ -133,6 +133,11 @@ msgid "Click again to delete everything"
 msgstr "Kliknij ponownie, aby usunąć wszystko"
 
 #. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Close"
+msgstr "Zamknij"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Closest relatives"
 msgstr "Najbliższe tradycje"
@@ -163,9 +168,19 @@ msgid "Copied. Now paste it into your chatbot."
 msgstr "Skopiowano. Teraz wklej go do swojego czatbota."
 
 #. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Copy link to these results"
+msgstr "Kopiuj link do wyniku"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/voice.astro
 msgid "Copy one prompt into ChatGPT, Claude or another chatbot, switch on voice mode and talk the 26 questions through. At the end it gives you a link to your results."
 msgstr "Skopiuj jeden prompt do ChatGPT, Claude'a lub innego czatbota, włącz tryb głosowy i przegadaj 26 pytań. Na końcu dostaniesz link do swoich wyników."
+
+#. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Copy the address from your browser bar"
+msgstr "Skopiuj adres z paska przeglądarki"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/voice.astro
@@ -256,6 +271,11 @@ msgid "Ecumenical councils"
 msgstr "Sobory powszechne"
 
 #. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Email"
+msgstr "E-mail"
+
+#. js-lingui-explicit-id
 #: src/components/CouncilTexts.astro
 msgid "English translation: H. R. Percival, in Schaff & Wace, Nicene and Post-Nicene Fathers, 2nd series, vol. 14 (1900). Public domain. Square brackets are the translator’s."
 msgstr "Przekład polski przygotowany dla serwisu na podstawie angielskiego przekładu H. R. Percivala (Schaff i Wace, Nicene and Post-Nicene Fathers, seria 2, t. 14, 1900), z uwzględnieniem oryginału greckiego. Nawiasy kwadratowe pochodzą od tłumacza."
@@ -332,8 +352,8 @@ msgstr "Jak wypadasz w porównaniu"
 
 #. js-lingui-explicit-id
 #: src/components/Results.svelte
-msgid "I matched {percent}% with {name}"
-msgstr "Pasuję w {percent}% do: {name}"
+msgid "I matched {percent}% with {name} on Denomination Compass. Which Christian tradition is closest to you?"
+msgstr "W Kompasie denominacji pasuję w {percent}% do: {name}. Która tradycja chrześcijańska jest Ci najbliższa?"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/creeds/[id].astro
@@ -388,8 +408,8 @@ msgstr "Legenda"
 
 #. js-lingui-explicit-id
 #: src/components/Results.svelte
-msgid "Link copied ✓"
-msgstr "Skopiowano link ✓"
+msgid "Link copied"
+msgstr "Link skopiowany"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -522,6 +542,11 @@ msgid "Paste it as your first message"
 msgstr "Wklej go jako pierwszą wiadomość"
 
 #. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Philosophy Compass, a sister quiz: 32 questions on God, the mind, free will and ethics, matched with 47 great thinkers."
+msgstr "Kompas filozoficzny, siostrzany quiz: 32 pytania o Boga, umysł, wolną wolę i etykę, a potem porównanie z 47 wielkimi myślicielami."
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Positions at a glance"
 msgstr "Stanowiska w skrócie"
@@ -540,6 +565,11 @@ msgstr "Obecni"
 #: src/pages/[lang]/councils/[slug].astro
 msgid "Presided"
 msgstr "Przewodniczył"
+
+#. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Preview of Philosophy Compass"
+msgstr "Podgląd Kompasu filozoficznego"
 
 #. js-lingui-explicit-id
 #: src/components/Quiz.svelte
@@ -578,6 +608,7 @@ msgid "Protestant"
 msgstr "Protestantyzm"
 
 #. js-lingui-explicit-id
+#: src/components/VoiceBar.astro
 #: src/pages/[lang]/voice.astro
 msgid "Question {n}: {text}"
 msgstr "Pytanie {n}: {text}"
@@ -665,6 +696,16 @@ msgstr "Przewiń w prawo"
 
 #. js-lingui-explicit-id
 #: src/components/Results.svelte
+msgid "Share"
+msgstr "Udostępnij"
+
+#. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Share on {name}"
+msgstr "Udostępnij: {name}"
+
+#. js-lingui-explicit-id
+#: src/components/Results.svelte
 msgid "Share result"
 msgstr "Udostępnij wynik"
 
@@ -722,6 +763,11 @@ msgstr "Symboliczne"
 #: src/components/Results.svelte
 msgid "Take it yourself"
 msgstr "Rozwiąż quiz"
+
+#. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Take Philosophy Compass"
+msgstr "Rozwiąż Kompas filozoficzny"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
@@ -881,6 +927,11 @@ msgid "Where you stand"
 msgstr "Gdzie się znajdujesz"
 
 #. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Which philosophers think like you?"
+msgstr "Którzy filozofowie myślą jak Ty?"
+
+#. js-lingui-explicit-id
 #: src/components/Quiz.svelte
 #: src/pages/[lang]/doctrines.astro
 msgid "Who believes what"
@@ -895,6 +946,11 @@ msgstr "Kto w co wierzy: wielkie pytania doktrynalne, tradycja po tradycji."
 #: src/pages/[lang]/councils/[slug].astro
 msgid "Why it matters today"
 msgstr "Dlaczego to ważne dziś"
+
+#. js-lingui-explicit-id
+#: src/components/VoiceBar.astro
+msgid "Works with ChatGPT, Claude, Gemini and other chatbots with a voice mode."
+msgstr "Działa z ChatGPT, Claude, Gemini i innymi czatbotami z trybem głosowym."
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro

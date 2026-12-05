@@ -10,8 +10,9 @@
   import Badge from './Badge.svelte';
   import Donut from './Donut.svelte';
   import CompassChart from './CompassChart.svelte';
+  import SisterNote from './SisterNote.svelte';
 
-  let { questions, denominations, lang }: { questions: Question[]; denominations: Denomination[]; lang: Lang } = $props();
+  let { questions, denominations, lang, icons }: { questions: Question[]; denominations: Denomination[]; lang: Lang; icons: Record<string, string> } = $props();
   const t = useT(lang);
 
   const byId = Object.fromEntries(denominations.map((d) => [d.id, d]));
@@ -22,6 +23,7 @@
   let loaded = $state(false);
   let open = $state<string | null>(null);
   let copied = $state(false);
+  let copyFailed = $state(false);
   let showAll = $state(false);
 
   onMount(() => {
@@ -73,19 +75,46 @@
     return o?.short ?? o?.label ?? a;
   }
 
+  const shareLink = () => (answers ? `${location.origin}${href(lang, '/results')}#a=${encodeAnswers(answers, questions)}` : '');
+  const shareText = () => (top && topD ? t('I matched {percent}% with {name} on Denomination Compass. Which Christian tradition is closest to you?', { percent: top.percent, name: topD.name }) : '');
+  async function copyLink() {
+    try {
+      await navigator.clipboard.writeText(shareLink());
+      copied = true;
+    } catch {
+      // Clipboard blocked: say where the link is instead.
+      copyFailed = true;
+    }
+    setTimeout(() => { copied = false; copyFailed = false; }, 3500);
+  }
+  /** The device's own share sheet where there is one (phones), otherwise copy the link. */
   async function share() {
     if (!answers) return;
-    const url = `${location.origin}${href(lang, '/results')}#a=${encodeAnswers(answers, questions)}`;
-    try {
-      if (navigator.share && matchMedia('(pointer:coarse)').matches) {
-        await navigator.share({ title: t('My Denomination Compass result'), text: t('I matched {percent}% with {name}', { percent: top.percent, name: topD?.name }), url });
-      } else {
-        await navigator.clipboard.writeText(url);
-        copied = true;
-        setTimeout(() => (copied = false), 1800);
+    if (navigator.share && matchMedia('(pointer:coarse)').matches) {
+      try {
+        await navigator.share({ title: t('My Denomination Compass result'), text: shareText(), url: shareLink() });
+        return;
+      } catch (e) {
+        if ((e as Error).name === 'AbortError') return;
       }
-    } catch { /* user cancelled */ }
+    }
+    copyLink();
   }
+  /** Plain links to each site's own share page: no scripts, no trackers on ours. */
+  const targets = $derived.by(() => {
+    if (!answers || !top) return [];
+    const u = encodeURIComponent(shareLink());
+    const tx = encodeURIComponent(shareText());
+    return [
+      { id: 'x', name: 'X', href: `https://x.com/intent/post?text=${tx}&url=${u}` },
+      { id: 'facebook', name: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${u}` },
+      { id: 'whatsapp', name: 'WhatsApp', href: `https://wa.me/?text=${tx}%20${u}` },
+      { id: 'telegram', name: 'Telegram', href: `https://t.me/share/url?url=${u}&text=${tx}` },
+      { id: 'reddit', name: 'Reddit', href: `https://www.reddit.com/submit?url=${u}&title=${tx}` },
+      { id: 'bluesky', name: 'Bluesky', href: `https://bsky.app/intent/compose?text=${tx}%20${u}` },
+      { id: 'email', name: t('Email'), href: `mailto:?subject=${encodeURIComponent(t('My Denomination Compass result'))}&body=${tx}%0A${u}` },
+    ];
+  });
 
   function saveShared() {
     if (!answers) return;
@@ -166,9 +195,27 @@
 
       <div class="mt-7 flex flex-wrap gap-2.5">
         <a href={href(lang, `/denominations/${topD.id}`)} class="btn btn-primary">{t('Explore')}: {topD.short}</a>
-        <button class="btn btn-ghost" onclick={share}>{copied ? t('Link copied ✓') : t('Share result')}</button>
+        <button class="btn btn-ghost" onclick={share}>
+          <svg class="size-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" /></svg>
+          {copied ? t('Link copied') : copyFailed ? t('Copy the address from your browser bar') : t('Share result')}
+        </button>
         <a href={href(lang, '/quiz')} class="btn btn-ghost">{t('Retake')}</a>
       </div>
+      <div class="mt-4 flex flex-wrap gap-2" role="group" aria-label={t('Share')}>
+        <button class="so" onclick={copyLink} aria-label={t('Copy link to these results')} title={t('Copy link to these results')}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" /><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" /></svg>
+        </button>
+        {#each targets as tg (tg.id)}
+          <a class="so" href={tg.href} target="_blank" rel="noopener noreferrer" aria-label={t('Share on {name}', { name: tg.name })} title={tg.name}>
+            {#if icons[tg.id]}
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={icons[tg.id]} /></svg>
+            {:else}
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3.5 6.5 8.5 6.5 8.5-6.5" /></svg>
+            {/if}
+          </a>
+        {/each}
+      </div>
+      <p class="sr-only" aria-live="polite">{copied ? t('Link copied') : copyFailed ? t('Copy the address from your browser bar') : ''}</p>
     </section>
 
     <!-- RUNNERS UP -->
@@ -177,7 +224,7 @@
         {@const d = byId[r.id]}
         <a
           href={href(lang, `/denominations/${d.id}`)}
-          class="card group flex items-center gap-4 p-5 transition hover:-translate-y-0.5"
+          class="card group flex min-w-0 items-center gap-4 p-5 transition hover:-translate-y-0.5"
           in:fly={{ y: 16, duration: 500, delay: 120 + i * 80, easing: cubicOut }}
         >
           <Badge id={d.id} color={d.color} size={52} />
@@ -262,4 +309,19 @@
       <CompassChart {points} {you} {lang} highlight={ranked.slice(0, 3).map((r) => r.id)} />
     </section>
   </div>
+  <SisterNote
+    url={`https://philosophy.muszarski.com/${lang}`}
+    storageKey="dc:pc-note:v1"
+    title={t('Which philosophers think like you?')}
+    text={t('Philosophy Compass, a sister quiz: 32 questions on God, the mind, free will and ethics, matched with 47 great thinkers.')}
+    cta={t('Take Philosophy Compass')}
+    close={t('Close')}
+    frameTitle={t('Preview of Philosophy Compass')}
+  />
 {/if}
+
+<style>
+  .so { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: none; color: var(--ink); cursor: pointer; transition: background-color .15s, color .15s, border-color .15s; }
+  .so svg { width: 18px; height: 18px; }
+  .so:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+</style>

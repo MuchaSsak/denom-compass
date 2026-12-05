@@ -34,6 +34,7 @@ export const privacy: Record<'en' | 'pl', LegalDoc> = {
       ] },
       { h: '4. Hosting', body: [
         'Serwis jest hostowany przez Vercel Inc. (USA) w ramach globalnej sieci CDN. Vercel przetwarza dane jako podmiot przetwarzający na zlecenie administratora (art. 28 RODO), a w zakresie danych o korzystaniu z własnej usługi także jako odrębny administrator.',
+        'Strona wyniku pokazuje podgląd siostrzanego serwisu Kompas filozoficzny (philosophy.muszarski.com, ten sam administrator i ten sam hosting). Podgląd ładuje się w ramce z tamtego adresu, więc Twoja przeglądarka łączy się z nim tak jak z tą stroną; ramka jest odizolowana: nie ma dostępu do plików cookie ani pamięci przeglądarki, a Twoje odpowiedzi nie są do niej przekazywane.',
         'Przekazanie danych do Vercel Inc. opiera się na decyzji Komisji Europejskiej stwierdzającej odpowiedni stopień ochrony w ramach EU-US Data Privacy Framework (decyzja wykonawcza (UE) 2023/1795, art. 45 RODO).',
       ] },
       { h: '5. Pliki cookie i pamięć przeglądarki', body: [
@@ -42,6 +43,7 @@ export const privacy: Record<'en' | 'pl', LegalDoc> = {
           'dc:progress:v1 - postęp w trwającym quizie',
           'dc:history:v1 - ostatnie wyniki (do 10)',
           'dc:theme, dc:lang - motyw i język',
+          'dc:pc-note:v1 - że zamknięto kartę o Kompasie filozoficznym',
         ],
         'Link „Udostępnij wynik” zawiera Twoje odpowiedzi w zakodowanej części adresu po znaku #. Ta część nie jest wysyłana do serwera, ale każdy, komu przekażesz link, zobaczy Twoje odpowiedzi.',
       ] },
@@ -87,6 +89,7 @@ export const privacy: Record<'en' | 'pl', LegalDoc> = {
       ] },
       { h: '4. Hosting', body: [
         'The Website is hosted by Vercel Inc. (USA) on its global CDN. Vercel processes data as a processor on the controller’s behalf (Art. 28 GDPR) and, for data about the use of its own service, as an independent controller.',
+        'The results page shows a preview of the sister site Philosophy Compass (philosophy.muszarski.com, same controller, same host). The preview loads in a frame from that address, so your browser connects to it as it does to this site; the frame is isolated: it cannot use cookies or browser storage, and your answers are not passed to it.',
         'Transfers to Vercel Inc. rely on the European Commission’s adequacy decision for the EU-US Data Privacy Framework (Implementing Decision (EU) 2023/1795, Art. 45 GDPR).',
       ] },
       { h: '5. Cookies and browser storage', body: [
@@ -95,6 +98,7 @@ export const privacy: Record<'en' | 'pl', LegalDoc> = {
           'dc:progress:v1 - progress in a quiz you are taking',
           'dc:history:v1 - recent results (up to 10)',
           'dc:theme, dc:lang - theme and language',
+          'dc:pc-note:v1 - that you closed the Philosophy Compass card',
         ],
         'The "Share result" link contains your answers in the encoded part of the address after #. That part is never sent to the server, but anyone you give the link to can see your answers.',
       ] },

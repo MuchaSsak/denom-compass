@@ -133,6 +133,11 @@ msgid "Click again to delete everything"
 msgstr "Click again to delete everything"
 
 #. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Close"
+msgstr "Close"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Closest relatives"
 msgstr "Closest relatives"
@@ -163,9 +168,19 @@ msgid "Copied. Now paste it into your chatbot."
 msgstr "Copied. Now paste it into your chatbot."
 
 #. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Copy link to these results"
+msgstr "Copy link to these results"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/voice.astro
 msgid "Copy one prompt into ChatGPT, Claude or another chatbot, switch on voice mode and talk the 26 questions through. At the end it gives you a link to your results."
 msgstr "Copy one prompt into ChatGPT, Claude or another chatbot, switch on voice mode and talk the 26 questions through. At the end it gives you a link to your results."
+
+#. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Copy the address from your browser bar"
+msgstr "Copy the address from your browser bar"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/voice.astro
@@ -256,6 +271,11 @@ msgid "Ecumenical councils"
 msgstr "Ecumenical councils"
 
 #. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Email"
+msgstr "Email"
+
+#. js-lingui-explicit-id
 #: src/components/CouncilTexts.astro
 msgid "English translation: H. R. Percival, in Schaff & Wace, Nicene and Post-Nicene Fathers, 2nd series, vol. 14 (1900). Public domain. Square brackets are the translator’s."
 msgstr "English translation: H. R. Percival, in Schaff & Wace, Nicene and Post-Nicene Fathers, 2nd series, vol. 14 (1900). Public domain. Square brackets are the translator’s."
@@ -332,8 +352,8 @@ msgstr "How you compare"
 
 #. js-lingui-explicit-id
 #: src/components/Results.svelte
-msgid "I matched {percent}% with {name}"
-msgstr "I matched {percent}% with {name}"
+msgid "I matched {percent}% with {name} on Denomination Compass. Which Christian tradition is closest to you?"
+msgstr "I matched {percent}% with {name} on Denomination Compass. Which Christian tradition is closest to you?"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/creeds/[id].astro
@@ -388,8 +408,8 @@ msgstr "Legend"
 
 #. js-lingui-explicit-id
 #: src/components/Results.svelte
-msgid "Link copied ✓"
-msgstr "Link copied ✓"
+msgid "Link copied"
+msgstr "Link copied"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -522,6 +542,11 @@ msgid "Paste it as your first message"
 msgstr "Paste it as your first message"
 
 #. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Philosophy Compass, a sister quiz: 32 questions on God, the mind, free will and ethics, matched with 47 great thinkers."
+msgstr "Philosophy Compass, a sister quiz: 32 questions on God, the mind, free will and ethics, matched with 47 great thinkers."
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Positions at a glance"
 msgstr "Positions at a glance"
@@ -540,6 +565,11 @@ msgstr "Present"
 #: src/pages/[lang]/councils/[slug].astro
 msgid "Presided"
 msgstr "Presided"
+
+#. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Preview of Philosophy Compass"
+msgstr "Preview of Philosophy Compass"
 
 #. js-lingui-explicit-id
 #: src/components/Quiz.svelte
@@ -578,6 +608,7 @@ msgid "Protestant"
 msgstr "Protestant"
 
 #. js-lingui-explicit-id
+#: src/components/VoiceBar.astro
 #: src/pages/[lang]/voice.astro
 msgid "Question {n}: {text}"
 msgstr "Question {n}: {text}"
@@ -665,6 +696,16 @@ msgstr "Scroll right"
 
 #. js-lingui-explicit-id
 #: src/components/Results.svelte
+msgid "Share"
+msgstr "Share"
+
+#. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Share on {name}"
+msgstr "Share on {name}"
+
+#. js-lingui-explicit-id
+#: src/components/Results.svelte
 msgid "Share result"
 msgstr "Share result"
 
@@ -722,6 +763,11 @@ msgstr "Symbolic"
 #: src/components/Results.svelte
 msgid "Take it yourself"
 msgstr "Take it yourself"
+
+#. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Take Philosophy Compass"
+msgstr "Take Philosophy Compass"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
@@ -881,6 +927,11 @@ msgid "Where you stand"
 msgstr "Where you stand"
 
 #. js-lingui-explicit-id
+#: src/components/Results.svelte
+msgid "Which philosophers think like you?"
+msgstr "Which philosophers think like you?"
+
+#. js-lingui-explicit-id
 #: src/components/Quiz.svelte
 #: src/pages/[lang]/doctrines.astro
 msgid "Who believes what"
@@ -895,6 +946,11 @@ msgstr "Who believes what: the big doctrinal questions, tradition by tradition."
 #: src/pages/[lang]/councils/[slug].astro
 msgid "Why it matters today"
 msgstr "Why it matters today"
+
+#. js-lingui-explicit-id
+#: src/components/VoiceBar.astro
+msgid "Works with ChatGPT, Claude, Gemini and other chatbots with a voice mode."
+msgstr "Works with ChatGPT, Claude, Gemini and other chatbots with a voice mode."
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
