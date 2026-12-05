@@ -34,7 +34,7 @@ const abs = (l: Lang) => new URL(href(l, rest === '/' ? '' : rest), site).href;
 const ogImage = new URL(`/og-${lang}.png`, site).href;
 
 /** Breadcrumb trail from the path: section page, then the current page. */
-const sectionNames: Record<string, string> = { quiz: t('Quiz'), results: t('Results'), doctrines: t('Doctrines'), councils: t('Councils'), creeds: t('Creeds'), denominations: t('Traditions'), privacy: t('Privacy policy'), terms: t('Terms of use') };
+const sectionNames: Record<string, string> = { quiz: t('Quiz'), results: t('Results'), doctrines: t('Doctrines'), councils: t('Councils'), creeds: t('Creeds'), denominations: t('Traditions'), privacy: t('Privacy policy'), terms: t('Terms of use'), voice: t('Take the quiz by voice') };
 const segs = rest.split('/').filter(Boolean);
 const crumbs = segs.length === 0 ? [] : segs.length === 1
   ? [{ name: title ?? sectionNames[segs[0]] ?? segs[0], path: `/${segs[0]}` }]
@@ -229,6 +229,8 @@ function flag(l: Lang) {
     <main class:list={['mx-auto w-full flex-1 px-4 pb-16 sm:px-6', wide ? 'max-w-6xl' : 'max-w-5xl']}>
       <slot />
     </main>
+
+    <slot name="after" />
 
     <footer class="border-t border-line/70">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-5 text-sm text-muted sm:px-6">

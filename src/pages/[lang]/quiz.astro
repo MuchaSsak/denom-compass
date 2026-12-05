@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Quiz from '../../components/Quiz.svelte';
+import VoiceBar from '../../components/VoiceBar.astro';
 import { dataFor } from '../../data/localized';
 import { langPaths, useT, type Lang } from '../../i18n';
 
@@ -11,4 +12,5 @@ const { questions, denominations, topicTitles } = dataFor(lang);
 ---
 <Base title={t('Quiz')}>
   <Quiz client:load {questions} {denominations} topics={topicTitles} {lang} />
+  <VoiceBar slot="after" />
 </Base>

@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Quiz from '../../components/Quiz.svelte';
+import VoiceBar from '../../components/VoiceBar.astro';
 import { dataFor } from '../../data/localized';
 import { langPaths, href, type Lang } from '../../i18n';
 
@@ -17,4 +18,5 @@ const resultsUrl = href(lang, '/results');
     } catch {}
   </script>
   <Quiz client:load {questions} {denominations} topics={topicTitles} {lang} />
+  <VoiceBar slot="after" />
 </Base>

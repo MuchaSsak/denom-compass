@@ -1,0 +1,13 @@
+---
+/** Full-width ink band above the footer that points to /voice (owner: not in the navigation). */
+import { href, useT, type Lang } from '../i18n';
+
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+---
+<aside class="bg-ink text-bg" aria-labelledby="voice-h">
+  <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-7 gap-y-3 px-4 py-5 sm:px-6">
+    <p class="max-w-2xl text-[0.98rem] leading-relaxed"><b id="voice-h" class="font-semibold">{t('Rather talk than click?')}</b> {t('Answer the 26 questions in a voice chat with your own chatbot, then open your results here.')}</p>
+    <a href={href(lang, '/voice')} class="inline-flex min-h-11 flex-none items-center rounded-full border border-bg/70 px-5 text-sm font-semibold transition-colors hover:bg-bg hover:text-ink">{t('How it works by voice')}</a>
+  </div>
+</aside>

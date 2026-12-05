@@ -23,6 +23,11 @@ msgid "{n} of 21"
 msgstr "{n} z 21"
 
 #. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "A chatbot can misread you. Check the answers it lists, and the answer-by-answer breakdown under each tradition on your results page. You can always take the quiz here by clicking."
+msgstr "Czatbot może cię źle zrozumieć. Sprawdź odpowiedzi, które wypisze, i zestawienie odpowiedzi przy każdej tradycji na stronie wyników. Zawsze możesz też rozwiązać quiz tutaj, klikając."
+
+#. js-lingui-explicit-id
 #: src/components/Results.svelte
 msgid "A near-perfect match"
 msgstr "Niemal idealne dopasowanie"
@@ -58,6 +63,11 @@ msgid "Adherents"
 msgstr "Wyznawcy"
 
 #. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "After the last question it writes a link and lists your answers. Check them, then open the link: your results open here, with your closest traditions, the compass and how every tradition compares."
+msgstr "Po ostatnim pytaniu czatbot napisze link i wypisze twoje odpowiedzi. Sprawdź je i otwórz link: wyniki otworzą się tutaj, z najbliższymi tradycjami, kompasem i porównaniem ze wszystkimi tradycjami."
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/councils/[slug].astro
 msgid "Afterwards"
 msgstr "Następstwa"
@@ -81,6 +91,11 @@ msgstr "Wszystkie dane tej strony zostały usunięte z tego urządzenia."
 #: src/i18n/labels.ts
 msgid "Anglican"
 msgstr "Anglikanizm"
+
+#. js-lingui-explicit-id
+#: src/components/VoiceBar.astro
+msgid "Answer the 26 questions in a voice chat with your own chatbot, then open your results here."
+msgstr "Odpowiedz na 26 pytań w rozmowie głosowej ze swoim czatbotem, a potem otwórz tu swoje wyniki."
 
 #. js-lingui-explicit-id
 #: src/components/Results.svelte
@@ -141,6 +156,21 @@ msgstr "Wyznają"
 #: src/pages/[lang]/councils/[slug].astro
 msgid "Context, key figures, decisions and which churches accept it."
 msgstr "Tło, kluczowe postacie, postanowienia i Kościoły, które go przyjmują."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Copied. Now paste it into your chatbot."
+msgstr "Skopiowano. Teraz wklej go do swojego czatbota."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Copy one prompt into ChatGPT, Claude or another chatbot, switch on voice mode and talk the 26 questions through. At the end it gives you a link to your results."
+msgstr "Skopiuj jeden prompt do ChatGPT, Claude'a lub innego czatbota, włącz tryb głosowy i przegadaj 26 pytań. Na końcu dostaniesz link do swoich wyników."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Copy the prompt"
+msgstr "Skopiuj prompt"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/councils/[slug].astro
@@ -266,14 +296,29 @@ msgid "Full text, origin and which churches use it."
 msgstr "Pełny tekst, pochodzenie i Kościoły, które go używają."
 
 #. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Good to know"
+msgstr "Warto wiedzieć"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Governance"
 msgstr "Ustrój"
 
 #. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Here is your link:"
+msgstr "Oto twój link:"
+
+#. js-lingui-explicit-id
 #: src/i18n/labels.ts
 msgid "Historic peace churches"
 msgstr "Historyczne Kościoły pokoju"
+
+#. js-lingui-explicit-id
+#: src/components/VoiceBar.astro
+msgid "How it works by voice"
+msgstr "Jak to działa głosowo"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/councils/index.astro
@@ -299,6 +344,11 @@ msgstr "W skrócie"
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Is this your tradition?"
 msgstr "Czy to twoja tradycja?"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "It tells the chatbot how to interview you, lists the 26 questions with their answers, and explains how to build your results link."
+msgstr "Mówi czatbotowi, jak przeprowadzić z tobą rozmowę, zawiera 26 pytań z odpowiedziami i wyjaśnia, jak zbudować link do wyników."
 
 #. js-lingui-explicit-id
 #: src/components/CouncilTexts.astro
@@ -360,6 +410,11 @@ msgstr "Dopasowanie nr {n}"
 #: src/layouts/Base.astro
 msgid "Menu"
 msgstr "Menu"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Message"
+msgstr "Wiadomość"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
@@ -437,6 +492,16 @@ msgid "Not used by"
 msgstr "Nie używają"
 
 #. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Open the chatbot app on your phone (or its website), start a new chat, paste the prompt and send it."
+msgstr "Otwórz aplikację czatbota w telefonie (albo jego stronę), zacznij nowy czat, wklej prompt i wyślij."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Open your link"
+msgstr "Otwórz swój link"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/creeds/[id].astro
 msgid "Origin"
 msgstr "Pochodzenie"
@@ -452,9 +517,19 @@ msgid "Orthodox"
 msgstr "Prawosławie"
 
 #. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Paste it as your first message"
+msgstr "Wklej go jako pierwszą wiadomość"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Positions at a glance"
 msgstr "Stanowiska w skrócie"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Prefer to click? Take the quiz"
+msgstr "Wolisz klikać? Rozwiąż quiz"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/councils/[slug].astro
@@ -503,10 +578,25 @@ msgid "Protestant"
 msgstr "Protestantyzm"
 
 #. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Question {n}: {text}"
+msgstr "Pytanie {n}: {text}"
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 #: src/pages/[lang]/quiz.astro
 msgid "Quiz"
 msgstr "Quiz"
+
+#. js-lingui-explicit-id
+#: src/components/VoiceBar.astro
+msgid "Rather talk than click?"
+msgstr "Wolisz mówić niż klikać?"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Rather talk than click? Copy a prompt into your own chatbot (ChatGPT, Claude, Gemini or another), switch on voice mode and talk it through. It asks the 26 questions, listens to how you think, picks the closest answers and, at the end, gives you a link to your results here."
+msgstr "Wolisz mówić niż klikać? Skopiuj prompt do swojego czatbota (ChatGPT, Claude, Gemini lub inny), włącz tryb głosowy i porozmawiajcie. Czatbot zada 26 pytań, wysłucha, jak myślisz, dobierze najbliższe odpowiedzi, a na końcu poda link do twoich wyników na tej stronie."
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/creeds/index.astro
@@ -599,6 +689,11 @@ msgid "Show fewer"
 msgstr "Pokaż mniej"
 
 #. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Show the prompt"
+msgstr "Pokaż prompt"
+
+#. js-lingui-explicit-id
 #: src/components/CompassChart.svelte
 msgid "Sovereign grace"
 msgstr "Suwerenna łaska"
@@ -612,6 +707,11 @@ msgstr "Zacznij od nowa"
 #: src/components/Results.svelte
 msgid "Start the quiz"
 msgstr "Rozpocznij quiz"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Switch on voice mode and talk"
+msgstr "Włącz tryb głosowy i rozmawiaj"
 
 #. js-lingui-explicit-id
 #: src/components/CompassChart.svelte
@@ -629,9 +729,20 @@ msgid "Take the quiz"
 msgstr "Rozwiąż quiz"
 
 #. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/voice.astro
+msgid "Take the quiz by voice"
+msgstr "Quiz w rozmowie głosowej"
+
+#. js-lingui-explicit-id
 #: src/components/Results.svelte
 msgid "Take the quiz first"
 msgstr "Najpierw rozwiąż quiz"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Tap the voice button, usually next to the message box. Answer in your own words; say \"not sure\" to skip a question, or \"go back\" to change one. When your answer could fit two options, it asks you to say more."
+msgstr "Stuknij przycisk trybu głosowego, zwykle obok pola wiadomości. Odpowiadaj własnymi słowami; powiedz „nie wiem”, żeby pominąć pytanie, albo „wróć”, żeby zmienić odpowiedź. Gdy twoja odpowiedź pasuje do dwóch możliwości, czatbot poprosi o doprecyzowanie."
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -695,6 +806,11 @@ msgid "The Western councils"
 msgstr "Sobory zachodnie"
 
 #. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "This site receives nothing from the conversation. What you say goes to the chatbot company you choose, under its own terms and privacy policy."
+msgstr "Ta strona nie dostaje nic z rozmowy. To, co mówisz, trafia do firmy, której czatbota wybierzesz, na jej własnych zasadach i według jej polityki prywatności."
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Toggle dark mode"
 msgstr "Przełącz tryb ciemny"
@@ -720,9 +836,19 @@ msgid "Version {v} · in force from {date}"
 msgstr "Wersja {v} · obowiązuje od {date}"
 
 #. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Voice mode, and how long you can use it, depends on the app and your plan."
+msgstr "Dostępność trybu głosowego i limit czasu rozmowy zależą od aplikacji i twojego planu."
+
+#. js-lingui-explicit-id
 #: src/components/Quiz.svelte
 msgid "Weighing your answers…"
 msgstr "Analizuję twoje odpowiedzi…"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/voice.astro
+msgid "Welcome! Question 1: {text}"
+msgstr "Witaj! Pytanie 1: {text}"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/creeds/index.astro
