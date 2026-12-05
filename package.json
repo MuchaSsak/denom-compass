@@ -15,10 +15,8 @@
     "og": "tsx scripts/og.ts"
   },
   "dependencies": {
-    "@astrojs/node": "^11.1.13",
     "@astrojs/sitemap": "^3.7.5",
     "@astrojs/svelte": "^9.1.0",
-    "@astrojs/vercel": "^11.0.22",
     "@fontsource-variable/fraunces": "^5.3.0",
     "@fontsource-variable/inter": "^5.3.0",
     "@lingui/core": "^6.12.0",

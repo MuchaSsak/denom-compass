@@ -1,6 +1,6 @@
 # Denomination Compass
 
-Astro 7 + Svelte 5 + Tailwind 4 site in English and Polish (`/en/...`, `/pl/...`), live at https://denoms.muszarski.com. A 26-question theology quiz matches users against 18 Christian traditions, with profile pages, a doctrine comparison, council and creed pages, and an optional AI reading. Pages are static; the only server code is `/api/analyze` (Vercel function). User state lives in `localStorage`.
+Astro 7 + Svelte 5 + Tailwind 4 site in English and Polish (`/en/...`, `/pl/...`), live at https://denoms.muszarski.com. A 26-question theology quiz matches users against 18 Christian traditions, with profile pages, a doctrine comparison, council and creed pages. The site is fully static (no adapter, no server code, no runtime env vars); Vercel serves `dist/`. User state lives in `localStorage`.
 
 This file is the **schema** of the project wiki (Karpathy-style LLM wiki). Knowledge lives in `.claude/project-info/`:
 
@@ -28,7 +28,6 @@ This file is the **schema** of the project wiki (Karpathy-style LLM wiki). Knowl
 | Council detail pages (facts, figures, why it matters) | `wiki/research/councils.md`, `raw/council-details.md` | `src/data/councilDetails.ts`, `src/data/councilMatters.ts`, `src/data/glossary.ts` |
 | Creeds and confessions | `wiki/research/creeds.md` | `src/data/creeds.ts` |
 | Any UI text, Polish translation, URLs per language | `wiki/i18n.md`, `wiki/i18n-glossary.md` | `t('…')` in code → `npm run i18n:extract` → `src/locales/pl.po`; data text → `src/data/pl/*.ts` |
-| AI reading (prompt, model, consent, errors) | `wiki/ai.md` | `src/lib/ai.ts`, `src/pages/api/analyze.ts`, `src/components/AiReading.svelte` |
 | Meta tags, sitemap, OG images, accessibility rules | `wiki/seo-legal.md` | `src/layouts/Base.astro`, `astro.config.mjs`, `scripts/og.ts` |
 | Privacy policy, terms, consent | `wiki/seo-legal.md#legal` | `src/data/legal.ts` (bump `LEGAL_VERSION` on material changes) |
 | Deploy, domain, redirects, headers | `wiki/deploy.md` | `astro.config.mjs`, `vercel.json` |

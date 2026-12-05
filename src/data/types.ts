@@ -89,5 +89,3 @@ export interface CouncilDetail {
 }
 
 export type Answers = Record<string, OptionId | 'skip'>;
-/** Free-text notes per question id, plus `_general` for the overall reflection. */
-export type Notes = Record<string, string>;

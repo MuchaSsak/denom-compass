@@ -1,10 +1,10 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { fly, fade, slide } from 'svelte/transition';
+  import { fly, fade } from 'svelte/transition';
   import { cubicOut } from 'svelte/easing';
-  import type { Answers, Denomination, Notes, Question } from '../data/types';
+  import type { Answers, Denomination, Question } from '../data/types';
   import { rankAll } from '../lib/scoring';
-  import { loadProgress, saveProgress, clearProgress, pushHistory, loadNotes, saveNote, NOTE_MAX } from '../lib/storage';
+  import { loadProgress, saveProgress, clearProgress, pushHistory } from '../lib/storage';
   import Tip from './Tip.svelte';
   import Popover from './Popover.svelte';
   import { useT, href, type Lang } from '../i18n';
@@ -20,15 +20,12 @@
   const tipText = (o: { detail?: string; term?: string }) => [o.detail, o.term && `(${o.term})`].filter(Boolean).join(' ');
 
   let answers = $state<Answers>({});
-  let notes = $state<Notes>({});
   let index = $state(0);
   let dir = $state(1);
   let picked = $state<string | null>(null);
   let ready = $state(false);
   let finishing = $state(false);
-  let noteOpen = $state(false);
   let locked = false;
-  let noteTimer: ReturnType<typeof setTimeout> | undefined;
 
   const total = $derived(questions.length);
   const q = $derived(questions[index]);
@@ -37,13 +34,11 @@
   const skipped = $derived((picked ?? answers[q.id]) === 'skip');
 
   onMount(() => {
-    notes = loadNotes();
     const p = loadProgress();
     if (p && p.answers && Object.keys(p.answers).length) {
       answers = p.answers;
       index = Math.min(p.index, total - 1);
     }
-    noteOpen = !!notes[questions[index].id];
     ready = true;
   });
 
@@ -54,7 +49,6 @@
   function go(to: number, d: number) {
     dir = d;
     index = to;
-    noteOpen = !!notes[questions[to].id];
     persist();
   }
 
@@ -85,14 +79,6 @@
     answers = {};
     clearProgress();
     go(0, -1);
-  }
-
-  function onNote(e: Event) {
-    const text = (e.currentTarget as HTMLTextAreaElement).value;
-    notes[q.id] = text;
-    clearTimeout(noteTimer);
-    const id = q.id;
-    noteTimer = setTimeout(() => saveNote(id, text), 300);
   }
 
   function finish() {
@@ -232,27 +218,6 @@
               {skipped ? 'border-gold bg-gold/10 text-ink' : 'border-line text-muted hover:border-gold hover:text-ink'}"
             onclick={() => choose('skip')}
           >{t('Not sure')}</button>
-
-          <div class="mt-4">
-            {#if !noteOpen}
-              <button class="mx-auto flex items-center gap-1.5 text-sm font-medium text-muted hover:text-ink" onclick={() => (noteOpen = true)}>
-                <svg viewBox="0 0 20 20" class="size-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3.5l3 3L7 16H4v-3z" /></svg>
-                {t('Add a note')}
-              </button>
-            {:else}
-              <textarea
-                id="note-{q.id}"
-                rows="3"
-                maxlength={NOTE_MAX}
-                value={notes[q.id] ?? ''}
-                oninput={onNote}
-                aria-label={t('Your note')}
-                placeholder={t('In your own words…')}
-                class="w-full resize-y rounded-xl border border-line bg-surface px-3.5 py-2.5 text-[0.95rem] leading-relaxed outline-none placeholder:text-muted/70 focus:border-gold"
-                transition:slide={{ duration: 180 }}
-              ></textarea>
-            {/if}
-          </div>
         </div>
       </div>
     {/key}

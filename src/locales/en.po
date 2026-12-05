@@ -53,11 +53,6 @@ msgid "Accepted:"
 msgstr "Accepted:"
 
 #. js-lingui-explicit-id
-#: src/components/Quiz.svelte
-msgid "Add a note"
-msgstr "Add a note"
-
-#. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Adherents"
 msgstr "Adherents"
@@ -66,26 +61,6 @@ msgstr "Adherents"
 #: src/pages/[lang]/councils/[slug].astro
 msgid "Afterwards"
 msgstr "Afterwards"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "AI can be wrong."
-msgstr "AI can be wrong."
-
-#. js-lingui-explicit-id
-#: src/components/LegalPage.astro
-msgid "AI consent withdrawn."
-msgstr "AI consent withdrawn."
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "AI is not set up on this server yet."
-msgstr "AI is not set up on this server yet."
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "AI reading"
-msgstr "AI reading"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/councils/[slug].astro
@@ -108,16 +83,6 @@ msgid "Anglican"
 msgstr "Anglican"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Answer some questions or write a few words first."
-msgstr "Answer some questions or write a few words first."
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Applied ✓"
-msgstr "Applied ✓"
-
-#. js-lingui-explicit-id
 #: src/components/Results.svelte
 msgid "Are sacraments signs or channels of grace? Does salvation rest on God’s choice or your free response?"
 msgstr "Are sacraments signs or channels of grace? Does salvation rest on God’s choice or your free response?"
@@ -131,11 +96,6 @@ msgstr "Based on your answers on marriage, abortion and women’s ordination."
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Began"
 msgstr "Began"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Best fits"
-msgstr "Best fits"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/councils/[slug].astro
@@ -235,11 +195,6 @@ msgid "Denomination Compass: which Christian tradition shares your beliefs?"
 msgstr "Denomination Compass: which Christian tradition shares your beliefs?"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Describe your faith in your own words…"
-msgstr "Describe your faith in your own words…"
-
-#. js-lingui-explicit-id
 #: src/pages/[lang]/councils/index.astro
 msgid "Details"
 msgstr "Details"
@@ -311,11 +266,6 @@ msgid "Full text, origin and which churches use it."
 msgstr "Full text, origin and which churches use it."
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Get my AI reading"
-msgstr "Get my AI reading"
-
-#. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Governance"
 msgstr "Governance"
@@ -336,11 +286,6 @@ msgid "How you compare"
 msgstr "How you compare"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "I agree that my answers and notes, which may reveal my religious beliefs, are sent to OpenRouter (USA) and an AI model provider, possibly outside the EEA, to generate this reading. Free models may store prompts. I am 16 or older."
-msgstr "I agree that my answers and notes, which may reveal my religious beliefs, are sent to OpenRouter (USA) and an AI model provider, possibly outside the EEA, to generate this reading. Free models may store prompts. I am 16 or older."
-
-#. js-lingui-explicit-id
 #: src/components/Results.svelte
 msgid "I matched {percent}% with {name}"
 msgstr "I matched {percent}% with {name}"
@@ -349,16 +294,6 @@ msgstr "I matched {percent}% with {name}"
 #: src/pages/[lang]/creeds/[id].astro
 msgid "In short"
 msgstr "In short"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "In your own words"
-msgstr "In your own words"
-
-#. js-lingui-explicit-id
-#: src/components/Quiz.svelte
-msgid "In your own words…"
-msgstr "In your own words…"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
@@ -467,11 +402,6 @@ msgid "Next question"
 msgstr "Next question"
 
 #. js-lingui-explicit-id
-#: src/components/LegalPage.astro
-msgid "No AI consent was stored."
-msgstr "No AI consent was stored."
-
-#. js-lingui-explicit-id
 #: src/components/Results.svelte
 msgid "No results yet"
 msgstr "No results yet"
@@ -507,11 +437,6 @@ msgid "Not used by"
 msgstr "Not used by"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Optional"
-msgstr "Optional"
-
-#. js-lingui-explicit-id
 #: src/pages/[lang]/creeds/[id].astro
 msgid "Origin"
 msgstr "Origin"
@@ -525,16 +450,6 @@ msgstr "Origins"
 #: src/i18n/labels.ts
 msgid "Orthodox"
 msgstr "Orthodox"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Out of date - update to include your latest answers and notes."
-msgstr "Out of date - update to include your latest answers and notes."
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Please confirm the consent above first."
-msgstr "Please confirm the consent above first."
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
@@ -567,7 +482,6 @@ msgid "Privacy"
 msgstr "Privacy"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
 #: src/layouts/Base.astro
 #: src/pages/[lang]/terms.astro
 msgid "Privacy policy"
@@ -589,11 +503,6 @@ msgid "Protestant"
 msgstr "Protestant"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Question notes"
-msgstr "Question notes"
-
-#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 #: src/pages/[lang]/quiz.astro
 msgid "Quiz"
@@ -613,11 +522,6 @@ msgstr "Read more"
 #: src/components/CouncilTexts.astro
 msgid "Read the source"
 msgstr "Read the source"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Reading…"
-msgstr "Reading…"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/councils/index.astro
@@ -643,11 +547,6 @@ msgstr "Results"
 #: src/components/Results.svelte
 msgid "Retake"
 msgstr "Retake"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Run again"
-msgstr "Run again"
 
 #. js-lingui-explicit-id
 #: src/components/CompassChart.svelte
@@ -700,11 +599,6 @@ msgid "Show fewer"
 msgstr "Show fewer"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Something went wrong."
-msgstr "Something went wrong."
-
-#. js-lingui-explicit-id
 #: src/components/CompassChart.svelte
 msgid "Sovereign grace"
 msgstr "Sovereign grace"
@@ -740,11 +634,6 @@ msgid "Take the quiz first"
 msgstr "Take the quiz first"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Tensions"
-msgstr "Tensions"
-
-#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Terms"
 msgstr "Terms"
@@ -766,11 +655,6 @@ msgid "The 21 ecumenical councils: what each decided and which traditions accept
 msgstr "The 21 ecumenical councils: what each decided and which traditions accept it."
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "The AI service is unavailable right now. Try again later."
-msgstr "The AI service is unavailable right now. Try again later."
-
-#. js-lingui-explicit-id
 #: src/components/Results.svelte
 msgid "The compass"
 msgstr "The compass"
@@ -779,11 +663,6 @@ msgstr "The compass"
 #: src/components/CouncilTexts.astro
 msgid "The council’s own words"
 msgstr "The council’s own words"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "The free AI quota is used up for now. Try again later."
-msgstr "The free AI quota is used up for now. Try again later."
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/creeds/index.astro
@@ -801,16 +680,6 @@ msgid "The issue"
 msgstr "The issue"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "The model returned an unreadable answer. Try again."
-msgstr "The model returned an unreadable answer. Try again."
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "The model took too long. Try again."
-msgstr "The model took too long. Try again."
-
-#. js-lingui-explicit-id
 #: src/components/LegalPage.astro
 msgid "The Polish version is the original and prevails."
 msgstr "The Polish version is the original and prevails."
@@ -824,11 +693,6 @@ msgstr "The undivided Church"
 #: src/pages/[lang]/councils/index.astro
 msgid "The Western councils"
 msgstr "The Western councils"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "To reflect on"
-msgstr "To reflect on"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -851,16 +715,6 @@ msgid "Traditions"
 msgstr "Traditions"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Update AI reading"
-msgstr "Update AI reading"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Use “{label}”"
-msgstr "Use “{label}”"
-
-#. js-lingui-explicit-id
 #: src/components/LegalPage.astro
 msgid "Version {v} · in force from {date}"
 msgstr "Version {v} · in force from {date}"
@@ -876,11 +730,6 @@ msgid "What Christians confess together"
 msgstr "What Christians confess together"
 
 #. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "What do you believe?"
-msgstr "What do you believe?"
-
-#. js-lingui-explicit-id
 #: src/components/Quiz.svelte
 msgid "What does this mean?"
 msgstr "What does this mean?"
@@ -889,16 +738,6 @@ msgstr "What does this mean?"
 #: src/pages/[lang]/denominations/[id].astro
 msgid "What sets it apart"
 msgstr "What sets it apart"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "What you believe"
-msgstr "What you believe"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "What your words add"
-msgstr "What your words add"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/councils/[slug].astro
@@ -932,11 +771,6 @@ msgid "Why it matters today"
 msgstr "Why it matters today"
 
 #. js-lingui-explicit-id
-#: src/components/LegalPage.astro
-msgid "Withdraw AI consent"
-msgstr "Withdraw AI consent"
-
-#. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro
 msgid "Worship"
 msgstr "Worship"
@@ -960,16 +794,6 @@ msgstr "Your closest match"
 #: src/components/Results.svelte
 msgid "Your closest match - loosely"
 msgstr "Your closest match - loosely"
-
-#. js-lingui-explicit-id
-#: src/components/Quiz.svelte
-msgid "Your note"
-msgstr "Your note"
-
-#. js-lingui-explicit-id
-#: src/components/AiReading.svelte
-msgid "Your notes, answered"
-msgstr "Your notes, answered"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/denominations/[id].astro

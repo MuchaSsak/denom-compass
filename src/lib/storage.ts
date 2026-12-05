@@ -1,9 +1,7 @@
-import type { Answers, Notes } from '../data/types';
+import type { Answers } from '../data/types';
 
 const KEY_PROGRESS = 'dc:progress:v1';
 const KEY_HISTORY = 'dc:history:v1';
-const KEY_NOTES = 'dc:notes:v1';
-const KEY_AI = 'dc:ai:v1';
 
 export interface Progress {
   answers: Answers;
@@ -76,39 +74,4 @@ export function decodeAnswers(code: string, order: { id: string; options: { id: 
     out[q.id] = opt ? opt.id : 'skip';
   });
   return out;
-}
-
-/* ---------- free-text notes (per question + `_general`) ---------- */
-export const NOTE_MAX = 600;
-export const GENERAL_MAX = 2000;
-export const loadNotes = (): Notes => read<Notes>(KEY_NOTES) ?? {};
-export function saveNote(id: string, text: string) {
-  const notes = loadNotes();
-  const t = text.slice(0, id === '_general' ? GENERAL_MAX : NOTE_MAX);
-  if (t.trim()) notes[id] = t;
-  else delete notes[id];
-  write(KEY_NOTES, notes);
-  return notes;
-}
-
-/* ---------- cached AI reading ---------- */
-export interface AiCache<T> { key: string; result: T; model: string; at: number }
-export const loadAi = <T>() => read<AiCache<T>>(KEY_AI);
-export const saveAi = <T>(c: AiCache<T>) => write(KEY_AI, c);
-export const clearAi = () => { try { localStorage.removeItem(KEY_AI); } catch { /* noop */ } };
-
-/** Stable cache key for a set of answers + notes. */
-export function inputKey(answers: Answers, notes: Notes) {
-  const s = JSON.stringify([Object.entries(answers).sort(), Object.entries(notes).sort()]);
-  let h = 5381;
-  for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0;
-  return (h >>> 0).toString(36);
-}
-
-/** Replace the answers of the latest finished result (e.g. after applying an AI suggestion). */
-export function updateLatest(answers: Answers, topId: string, topPercent: number) {
-  const list = loadHistory();
-  if (!list.length) return;
-  list[0] = { ...list[0], answers, topId, topPercent };
-  write(KEY_HISTORY, list);
 }

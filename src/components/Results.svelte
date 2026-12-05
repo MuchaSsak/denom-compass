@@ -4,8 +4,7 @@
   import { cubicOut } from 'svelte/easing';
   import type { Answers, Denomination, Question } from '../data/types';
   import { rankAll, compassFromAnswers, compassForDenomination, progressiveScore, type MatchResult } from '../lib/scoring';
-  import { latestResult, decodeAnswers, encodeAnswers, pushHistory, updateLatest } from '../lib/storage';
-  import AiReading from './AiReading.svelte';
+  import { latestResult, decodeAnswers, encodeAnswers, pushHistory } from '../lib/storage';
   import { useT, href, type Lang } from '../i18n';
   import { familyName } from '../i18n/labels';
   import Badge from './Badge.svelte';
@@ -93,14 +92,6 @@
     pushHistory({ answers: $state.snapshot(answers) as Answers, topId: top.id, topPercent: top.percent, finishedAt: Date.now() });
     shared = false;
     history.replaceState(null, '', href(lang, '/results'));
-  }
-
-  function applySuggestion(qid: string, oid: string) {
-    if (!answers) return;
-    answers[qid] = oid;
-    const snap = $state.snapshot(answers) as Answers;
-    const r = rankAll(denominations, questions, snap);
-    updateLatest(snap, r[0].id, r[0].percent);
   }
 
   const mark = (s: number) => (s >= 0.75 ? 'agree' : s >= 0.25 ? 'partial' : 'disagree');
@@ -260,11 +251,6 @@
         </div>
       {/if}
     </section>
-
-    <!-- AI -->
-    {#if !shared}
-      <div class="mt-14"><AiReading {answers} {questions} {denominations} {lang} onApply={applySuggestion} /></div>
-    {/if}
 
     <!-- COMPASS -->
     <section class="mt-14 grid items-center gap-8 lg:grid-cols-[1fr_1.1fr]">
